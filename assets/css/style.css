@@ -1,0 +1,145 @@
+/**
+ * Stylesheet Komponen Antarmuka - PetRescue.id
+ * Mendefinisikan kelas komponen yang dapat digunakan ulang (tombol, kartu,
+ * form input, badge status, dan grid responsif) di luar utility Tailwind CSS.
+ */
+
+/* --- Tombol (Button) --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1.25rem;
+  font-weight: 600;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  transition: all 0.15s ease;
+  text-align: center;
+  cursor: pointer;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-p {
+  background-color: #14B8A6;
+  color: #FFFFFF;
+  border-color: #14B8A6;
+}
+.btn-p:hover {
+  background-color: #0D9488;
+  border-color: #0D9488;
+}
+.btn-a {
+  background-color: #F59E0B;
+  color: #FFFFFF;
+  border-color: #F59E0B;
+}
+.btn-a:hover {
+  background-color: #D97706;
+  border-color: #D97706;
+}
+.btn-o {
+  color: #14B8A6;
+  border-color: #14B8A6;
+  background-color: transparent;
+}
+.btn-o:hover {
+  background-color: #CCFBF1;
+}
+.btn-d {
+  background-color: #DC2626;
+  color: #FFFFFF;
+  border-color: #DC2626;
+}
+.sm {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* --- Wadah Kartu & Kotak --- */
+.card {
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.box {
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  padding: 1.25rem;
+}
+.item {
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  background-color: #FFFFFF;
+}
+
+/* --- Formulir (Input & Label) --- */
+.inp {
+  width: 100%;
+  border: 1px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 0.625rem 0.75rem;
+  background-color: #FFFFFF;
+}
+.inp:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #14B8A6;
+}
+.lbl {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+/* --- Badge Status & Tipografi --- */
+.bdg {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  background-color: #CCFBF1;
+  color: #0D9488;
+  display: inline-block;
+}
+h2.t {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* --- Tata Letak Grid Responsif --- */
+.gridc {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 640px) {
+  .gridc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .gridc {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.two {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
